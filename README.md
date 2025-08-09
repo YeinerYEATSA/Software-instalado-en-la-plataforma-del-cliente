@@ -1,0 +1,1 @@
+# Software-instalado-en-la-plataforma-del-cliente
